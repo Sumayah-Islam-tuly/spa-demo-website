@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Volta's Spa Essentials</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <div class="social-links">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                </div>
+            </div>
+            <div class="top-bar-right">
+                <div class="lang-switcher">
+                    <img src="https://flagcdn.com/w20/fr.png" alt="French"> FR
+                </div>
+                <a href="#" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.7rem;">SIGN UP</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">VOLTA'S SPA</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">HOME</a></li>
+                                        <li class="has-mega-menu">
+                        <a href="treatments.html">TREATMENTS</a>
+                        <!-- Mega Menu -->
+                        <div class="mega-menu">
+                            <div>
+                                <h4>BODY & SPA</h4>
+                                <div class="mega-menu-list">
+                                    <a href="Treatments service/massage-details.html">Massages</a>
+                                    <a href="Treatments service/body-treatments-details.html">Body Treatments</a>
+                                    <a href="Treatments service/spa-packages-details.html">Spa Packages</a>
+                                </div>
+                            </div>
+                            <div>
+                                <h4>BEAUTY ESTHETICS</h4>
+                                <div class="mega-menu-list">
+                                    <a href="Treatments service/facial-details.html">Facials</a>
+                                    <a href="Treatments service/manicures-pedicures-details.html">Manicures & Pedicures</a>
+                                    <a href="Treatments service/tanning-details.html">Tanning</a>
+                                </div>
+                            </div>
+                            <div>
+                                <h4>HAIR REMOVAL & BROWS</h4>
+                                <div class="mega-menu-list">
+                                    <a href="Treatments service/waxing-details.html">Waxing</a>
+                                    <a href="Treatments service/facial-threading-details.html">Facial Threading</a>
+                                    <a href="Treatments service/brows-lashes-details.html">Brows & Lashes</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="shop.html">SHOP</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <a href="#">SEARCH</a>
+                <a href="#">CART (0)</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="height: 40vh;">
+        <div class="hero-bg">
+            <img src="spa-accessory-composition-set-in-day-spa-hotel-beauty-wellness-centre-spa-product-are-placed-in-luxury-spa-resort-room-ready-for-massage-therapy-from-professional-service-photo.jpg"
+                alt="Spa Products">
+        </div>
+        <div class="container hero-content">
+            <h1>Botanical Essentials & Gift Cards</h1>
+            <p>Nourish your skin and soul with our dermatologically tested organic collection, or gift the experience of
+                serenity to a loved one.</p>
+        </div>
+    </section>
+
+    <!-- Partners Logo Section -->
+    <section class="partners">
+        <div class="container">
+            <div class="partners-carousel">
+                <div class="partners-logos">
+                    <span>LUXURY HOTELS</span>
+                    <span>SPA ASSOC</span>
+                    <span>WELLNESS CO</span>
+                    <span>PURE ORGANIC</span>
+                    <span>ELITE SPA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Content -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="shop-layout">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div style="margin-bottom: 3rem;">
+                        <h4>CATEGORIES</h4>
+                        <select style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; margin-top: 1rem;">
+                            <option>All Products</option>
+                            <option>Skincare</option>
+                            <option>Body Care</option>
+                            <option>Essential Oils</option>
+                            <option>Gift Cards</option>
+                        </select>
+                    </div>
+
+                    <div style="margin-bottom: 3rem;">
+                        <h4>PRICE RANGE</h4>
+                        <input type="range" min="10" max="500" value="250" style="width: 100%; margin-top: 1rem;">
+                        <div
+                            style="display: flex; justify-content: space-between; font-size: 0.8rem; margin-top: 0.5rem;">
+                            <span>$10</span>
+                            <span>$500</span>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Grid -->
+                <main>
+                    <div
+                        style="display: flex; justify-content: space-between; margin-bottom: 2rem; align-items: center;">
+                        <p>Showing 1-9 of 24 products</p>
+                        <select style="padding: 0.5rem;">
+                            <option>Default Sorting</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                        </select>
+                    </div>
+
+                    <div class="product-grid">
+                        <div class="product-card" style="position: relative;">
+                            <img src="images.jpg" alt="Botanical Oil">
+                            <h3>Organic Body Oil</h3>
+                            <p style="color: var(--primary); font-weight: bold;">$45.00</p>
+                            <a href="#" class="btn btn-primary"
+                                style="padding: 0.5rem 1rem; font-size: 0.7rem; margin-top: 1rem;">ADD TO CART</a>
+                        </div>
+                        <div class="product-card" style="position: relative;">
+                            <img src="what-is-a-spa.webp" alt="Body Scrub">
+                            <h3>Sea Salt Body Scrub</h3>
+                            <p style="color: var(--primary); font-weight: bold;">$38.00</p>
+                            <a href="#" class="btn btn-primary"
+                                style="padding: 0.5rem 1rem; font-size: 0.7rem; margin-top: 1rem;">ADD TO CART</a>
+                        </div>
+                        <div class="product-card" style="position: relative; opacity: 0.7;">
+                            <span class="badge-out-of-stock">OUT OF STOCK</span>
+                            <img src="44.spa_.jpg" alt="Night Cream">
+                            <h3>Botanical Night Cream</h3>
+                            <p style="color: var(--primary); font-weight: bold;">$62.00</p>
+                            <a href="#" class="btn btn-outline"
+                                style="padding: 0.5rem 1rem; font-size: 0.7rem; margin-top: 1rem; cursor: not-allowed;">NOTIFY
+                                ME</a>
+                        </div>
+                        <!-- Gift Cards Added -->
+                        <div class="product-card" style="position: relative; border: 2px solid var(--primary);">
+                            <img src="spa-packages-background.webp" alt="Gift Card">
+                            <h3>$100 Gift Card</h3>
+                            <p style="color: var(--primary); font-weight: bold;">$100.00</p>
+                            <a href="#" class="btn btn-primary"
+                                style="padding: 0.5rem 1rem; font-size: 0.7rem; margin-top: 1rem;">PURCHASE</a>
+                        </div>
+                        <div class="product-card" style="position: relative; border: 2px solid var(--primary);">
+                            <img src="spa-packages-background.webp" alt="Gift Card">
+                            <h3>$250 Gift Card</h3>
+                            <p style="color: var(--primary); font-weight: bold;">$250.00</p>
+                            <a href="#" class="btn btn-primary"
+                                style="padding: 0.5rem 1rem; font-size: 0.7rem; margin-top: 1rem;">PURCHASE</a>
+                        </div>
+                        <div class="product-card" style="position: relative;">
+                            <img src="images.jpg" alt="Facial Mask">
+                            <h3>Rose Clay Mask</h3>
+                            <p style="color: var(--primary); font-weight: bold;">$32.00</p>
+                            <a href="#" class="btn btn-primary"
+                                style="padding: 0.5rem 1rem; font-size: 0.7rem; margin-top: 1rem;">ADD TO CART</a>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding" style="background: var(--bg-dark); color: white;">
+        <div class="container">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Their products are as luxurious as their treatments. My skin has never
+                    looked better."</p>
+                <p class="testimonial-author">&mdash; Sarah J., Verified Customer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sign Up Section -->
+    <section class="section-padding signup-section">
+        <div class="container">
+            <h2>Join Our Wellness Circle</h2>
+            <p>Subscribe to receive exclusive offers and wellness tips.</p>
+            <form class="signup-form">
+                <input type="email" placeholder="YOUR EMAIL ADDRESS">
+                <button type="submit" class="btn btn-primary">SUBSCRIBE</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo footer-logo" style="color: white;">VOLTA'S</div>
+                    <p style="opacity: 0.7;">Your sanctuary for holistic wellness and luxury relaxation in the heart of
+                        the city.</p>
+                </div>
+                <div>
+                    <h4>QUICK LINKS</h4>
+                    <ul class="footer-links">
+                        <li><a href="treatments.html">Treatments</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Wellness Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>TREATMENTS</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Massage Therapy</a></li>
+                        <li><a href="#">Facial Rituals</a></li>
+                        <li><a href="#">Body Glow</a></li>
+                        <li><a href="#">Nail Care</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>CONTACT</h4>
+                    <ul class="footer-links">
+                        <li>123 Serenity Blvd, Wellness City</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>concierge@voltaspa.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div style="margin-bottom: 2rem;">
+                    <div class="lang-switcher" style="justify-content: center;">
+                        <img src="https://flagcdn.com/w20/fr.png" alt="French"> FR | EN <img
+                            src="https://flagcdn.com/w20/gb.png" alt="English">
+                    </div>
+                </div>
+                <p>&copy; 2026 Volta's Spa. All rights reserved. Designed with Elegance.</p>
+                <div style="margin-top: 1rem; font-size: 10px; opacity: 0.4;">
+                    DOCUMENT CODE: TETON-MS-03-010 | REVISION LEVEL: 00 | EFFECTIVE DATE: 01/02/2022 | CREATED BY: Mizan
+                    Rahman
+                </div>
+                <p style="margin-top: 1rem;"><a href="spa-etiquette.html" style="opacity: 0.6;">Spa Etiquette</a></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brows & Lashes | Volta's Spa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../index.css">
+    <style>
+        .menu-container {
+            padding: 4rem 0;
+        }
+        .menu-category {
+            background: var(--bg-light);
+            border-radius: 8px;
+            padding: 3rem;
+            margin-bottom: 4rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            border-top: 4px solid var(--primary);
+        }
+        .menu-category h2 {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+        }
+        .menu-group {
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            padding-bottom: 1.5rem;
+        }
+        .menu-group h3 {
+            font-size: 1.2rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-family: var(--e-global-typography-primary-font-family), sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+        }
+        .menu-item:last-child {
+            margin-bottom: 0;
+        }
+        .menu-item strong {
+            color: var(--secondary);
+            font-weight: 600;
+        }
+        .menu-time {
+            font-size: 0.85rem;
+            opacity: 0.6;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <div class="social-links">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                </div>
+            </div>
+            <div class="top-bar-right">
+                <div class="lang-switcher">
+                    <img src="https://flagcdn.com/w20/fr.png" alt="French"> FR
+                </div>
+                <a href="#" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.7rem;">SIGN UP</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">VOLTA'S SPA</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="../index.html">HOME</a></li>
+                    <li>
+                        <a href="../treatments.html">TREATMENTS</a>
+                        <!-- Mega Menu -->
+                        <div class="mega-menu">
+                            <div>
+                                <h4>BODY & SPA</h4>
+                                <div class="mega-menu-list">
+                                    <a href="../Treatments service/massage-details.html">Massages</a>
+                                    <a href="../Treatments service/body-treatments-details.html">Body Treatments</a>
+                                    <a href="../Treatments service/spa-packages-details.html">Spa Packages</a>
+                                </div>
+                            </div>
+                            <div>
+                                <h4>BEAUTY ESTHETICS</h4>
+                                <div class="mega-menu-list">
+                                    <a href="../Treatments service/facial-details.html">Facials</a>
+                                    <a href="../Treatments service/manicures-pedicures-details.html">Manicures & Pedicures</a>
+                                    <a href="../Treatments service/tanning-details.html">Tanning</a>
+                                </div>
+                            </div>
+                            <div>
+                                <h4>HAIR REMOVAL & BROWS</h4>
+                                <div class="mega-menu-list">
+                                    <a href="../Treatments service/waxing-details.html">Waxing</a>
+                                    <a href="../Treatments service/facial-threading-details.html">Facial Threading</a>
+                                    <a href="../Treatments service/brows-lashes-details.html">Brows & Lashes</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="../shop.html">SHOP</a></li>
+                    <li><a href="../about.html">ABOUT</a></li>
+                    <li><a href="../blog.html">BLOG</a></li>
+                    <li><a href="../contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <a href="#">SEARCH</a>
+                <a href="#">CART (0)</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="height: 50vh;">
+        <div class="hero-bg">
+            <img src="../../Website%20Content/Volta_Spa_%26_Beauty_UKD_4_xx.jpg" alt="Brows & Lashes">
+        </div>
+        <div class="container hero-content">
+            <h1>Brows & Lashes</h1>
+            <p>Define your look with our expert shaping, tinting, waxing, and threading packages.</p>
+        </div>
+    </section>
+
+    <!-- Menu List -->
+    <section class="menu-container">
+        <div class="container">
+
+            <div class="menu-category">
+                <h2>Treatments & Packages</h2>
+                <div class="menu-grid">
+                    
+                    <div>
+                        <div class="menu-group">
+                            <h3>Eyebrow & Eyelash Tinting</h3>
+                            <div class="menu-item">
+                                <span>Eyebrow Tint <span class="menu-time">20 mins</span></span>
+                                <strong>£11.00</strong>
+                            </div>
+                            <div class="menu-item">
+                                <span>Eyelash Tint <span class="menu-time">20 mins</span></span>
+                                <strong>£15.00</strong>
+                            </div>
+                            <div class="menu-item">
+                                <span>Eyebrow & Eyelash Tint <span class="menu-time">30 mins</span></span>
+                                <strong>£26.00</strong>
+                            </div>
+                        </div>
+
+                        <div class="menu-group">
+                            <h3>Eyebrow Hot Wax</h3>
+                            <div class="menu-item">
+                                <span>Eyebrow Tidy <span class="menu-time">25 mins</span></span>
+                                <strong>£10.00</strong>
+                            </div>
+                            <div class="menu-item">
+                                <span>Eyebrow Reshape <span class="menu-time">30 mins</span></span>
+                                <strong>£12.00</strong>
+                            </div>
+                        </div>
+
+                        <div class="menu-group">
+                            <h3>Eyebrow Threading & Tweezing</h3>
+                            <div class="menu-item">
+                                <span>Eyebrow Tidy <span class="menu-time">25 mins</span></span>
+                                <strong>£9.00</strong>
+                            </div>
+                            <div class="menu-item">
+                                <span>Eyebrow Reshape <span class="menu-time">25 mins</span></span>
+                                <strong>£11.00</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="menu-group">
+                            <h3>Brow Makeover</h3>
+                            <p style="font-size: 0.9rem; opacity: 0.8; margin-bottom: 1rem;">Eyebrow Shape & Tint Combination</p>
+                            <div class="menu-item">
+                                <span>Standard Shape & Tint <span class="menu-time">30 mins</span></span>
+                                <strong>£18.00</strong>
+                            </div>
+                            <div class="menu-item">
+                                <span>Extended Shape & Tint <span class="menu-time">45 mins</span></span>
+                                <strong>£19.00</strong>
+                            </div>
+                        </div>
+
+                        <div class="menu-group">
+                            <h3>Eye Wide Open Packages</h3>
+                            <p style="font-size: 0.9rem; opacity: 0.8; margin-bottom: 1rem;">Eyebrow & Eyelash Tint + Eyebrow Shape</p>
+                            <div class="menu-item">
+                                <span>With Threading <span class="menu-time">45 mins</span></span>
+                                <strong>£31.00</strong>
+                            </div>
+                            <div class="menu-item">
+                                <span>With Hot Wax <span class="menu-time">45 mins</span></span>
+                                <strong>£32.00</strong>
+                            </div>
+                        </div>
+
+                        <div class="menu-group">
+                            <h3>All In 1 Packages</h3>
+                            <p style="font-size: 0.9rem; opacity: 0.8; margin-bottom: 1rem;">Complete eye package including shaping & full tinting.</p>
+                            <div class="menu-item">
+                                <span>With Threading <span class="menu-time">1 hr 5 mins</span></span>
+                                <strong>£56.00</strong>
+                            </div>
+                            <div class="menu-item">
+                                <span>With Hot Wax <span class="menu-time">1 hr 5 mins</span></span>
+                                <strong>£57.00</strong>
+                            </div>
+                        </div>
+                        
+                        <div style="text-align: right; margin-top: 3rem;">
+                            <a href="https://www.fresha.com/providers/jcv87jkz?pId=452545" class="btn btn-primary">BOOK BROW TREATMENTS</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo footer-logo" style="color: white;">VOLTA'S</div>
+                    <p style="opacity: 0.7;">Your sanctuary for holistic wellness and luxury relaxation in the heart of the city.</p>
+                </div>
+                <div>
+                    <h4>QUICK LINKS</h4>
+                    <ul class="footer-links">
+                        <li><a href="../treatments.html">Treatments</a></li>
+                        <li><a href="../shop.html">Shop</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../blog.html">Wellness Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>CONTACT</h4>
+                    <ul class="footer-links">
+                        <li>123 Serenity Blvd, Wellness City</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>info@voltasspa.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Volta's Spa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
