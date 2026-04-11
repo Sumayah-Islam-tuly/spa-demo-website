@@ -631,3 +631,20 @@ footer {
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* Treatment Card Links */
+.treatment-item-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.treatment-item-link:hover {
+    transform: translateY(-10px);
+}
+
+.treatment-item-link:hover .btn-outline {
+    background: var(--primary);
+    color: white;
+}
